@@ -132,10 +132,10 @@ layers:
   ADJ:
   - ''
   - ''
-  - F7
-  - F8
-  - F9
-  - F12
+  - F1
+  - F2
+  - F3
+  - F10
   - BRI DEC
   - BRIGHTNESS AUTO
   - BRIGHTNESS INC
@@ -156,10 +156,10 @@ layers:
   - ''
   - ''
   - '&bootloader'
-  - F1
-  - F2
-  - F3
-  - F10
+  - F7
+  - F8
+  - F9
+  - F12
   - ''
   - ''
   - ''
