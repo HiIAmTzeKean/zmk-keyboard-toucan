@@ -94,7 +94,7 @@
         sym {
             display-name = "SYM";
             bindings = <
-&none  &kp LEFT_PARENTHESIS  &kp TILDE          &kp EXCLAMATION  &kp AT_SIGN   &kp HASH                        &soft_off  &kp PAGE_DOWN  &kp PAGE_UP  &none      &kp RIGHT_PARENTHESIS  &none
+&none  &kp LEFT_PARENTHESIS  &kp GRAVE          &kp EXCLAMATION  &kp AT_SIGN   &kp HASH                        &soft_off  &kp PAGE_DOWN  &kp PAGE_UP  &none      &kp RIGHT_PARENTHESIS  &none
 &none  &kp LEFT_BRACKET      &kp DOUBLE_QUOTES  &kp DOLLAR       &kp PERCENT   &kp LCTRL                       &kp LEFT   &kp DOWN       &kp UP       &kp RIGHT  &kp RIGHT_BRACKET      &none
 &none  &kp BACKSLASH         &none              &kp AMPERSAND    &kp ASTERISK  &kp LEFT_PARENTHESIS            &none      &kp MINUS      &kp EQUAL    &none      &kp PIPE               &none
                                                 &trans           &trans        &trans                  &trans  &trans     &trans
